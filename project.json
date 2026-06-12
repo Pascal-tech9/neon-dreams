@@ -1,0 +1,1031 @@
+{
+    "name": "com.neondreams.game",
+    "displayName": "Neon Dreams",
+    "productName": "Neon Dreams",
+    "version": "0.1.0",
+    "description": "A cyberpunk open-world action RPG set in Neo-Eden",
+    "category": "Games",
+    "publisher": "Neon Dreams Studio",
+    "companyName": "Neon Dreams Studio",
+    "defaultScene": "Assets/Scenes/MainGame.unity",
+    "launchScene": "Assets/Scenes/MainMenu.unity",
+    
+    "buildTargets": {
+        "windows": {
+            "target": "Windows",
+            "architecture": "x64"
+        },
+        "mac": {
+            "target": "Mac",
+            "architecture": "x64"
+        },
+        "linux": {
+            "target": "Linux",
+            "architecture": "x64"
+        }
+    },
+    
+    "qualitySettings": {
+        "default": "High",
+        "presets": {
+            "Low": {
+                "resolutionScale": 0.75,
+                "antiAliasing": "Disabled",
+                "shadows": "Hard",
+                "textureQuality": "Low"
+            },
+            "Medium": {
+                "resolutionScale": 1.0,
+                "antiAliasing": "FXAA",
+                "shadows": "Hard",
+                "textureQuality": "Medium"
+            },
+            "High": {
+                "resolutionScale": 1.0,
+                "antiAliasing": "TAA",
+                "shadows": "Soft",
+                "textureQuality": "High"
+            },
+            "Ultra": {
+                "resolutionScale": 1.5,
+                "antiAliasing": "SMAA",
+                "shadows": "Soft",
+                "textureQuality": "Ultra"
+            }
+        }
+    },
+    
+    "playerSettings": {
+        "companyName": "Neon Dreams Studio",
+        "productName": "Neon Dreams",
+        "defaultCursor": "Assets/Textures/Cursors/default.png",
+        "cursorHotspot": {"x": 0, "y": 0},
+        
+        "resolutionDialogSetting": "FullScreen",
+        "defaultScreenWidth": 1920,
+        "defaultScreenHeight": 1080,
+        "defaultWebScreenWidth": 960,
+        "defaultWebScreenHeight": 600,
+        
+        "targetPixelDensity": 30,
+        
+        "virtualRealitySplashScreen": "Assets/Textures/UI/vr_splash.png",
+        "virtualRealitySupported": true,
+        
+        "useAnimatedAutorotation": true,
+        "allowedAutorotateToPortrait": true,
+        "allowedAutorotateToPortraitUpsideDown": true,
+        "allowedAutorotateToLandscapeRight": true,
+        "allowedAutorotateToLandscapeLeft": true,
+        
+        "useOSAutorotation": true,
+        "use32BitDisplayBuffer": true,
+        "preserveFramebufferAlpha": false,
+        "disableDepthAndStencilBuffers": false,
+        "androidStartInFullscreen": true,
+        "androidRenderOutsideSafeArea": true,
+        "androidUseSwappy": true,
+        "androidBlitType": 0,
+        
+        "defaultInterfaceOrientation": "Auto Rotation",
+        "autoRotationBehavior": 1,
+        
+        "useMetal": true,
+        "useGLESVersion": 3,
+        "useLegacyWsaPipeline": false,
+        
+        "activeColorSpace": 1,
+        "mTRendering": 1,
+        "m_BuildTargetPlatformIcons": [],
+        "m_BuildTargetBatching": [],
+        "m_BuildTargetGraphicsJobs": [
+            {
+                "m_BuildTarget": "WindowsStandaloneSupport",
+                "m_GraphicsJobs": false
+            }
+        ],
+        "m_BuildTargetGraphicsJobMode": [],
+        "m_BuildTargetGraphicsAPIs": [
+            {
+                "m_BuildTarget": "WindowsStandaloneSupport",
+                "m_APIs": [12],
+                "m_Automatic": false
+            }
+        ],
+        "m_BuildTargetVRSettings": [],
+        
+        "gpuSkinning": true,
+        "xboxPIXTextureCapture": false,
+        "xboxEnableAvatar": false,
+        "xboxEnableKinect": false,
+        "xboxEnableKinectAutoTracking": false,
+        "xboxEnableFitness": false,
+        "visibleInBackground": true,
+        "allowFullscreenSwitch": true,
+        "fullscreenMode": 1,
+        "xboxSpeechDB": 0,
+        "xboxEnableHeadOrientation": false,
+        "xboxEnableGuest": false,
+        "xboxEnablePIXSampling": false,
+        "metalFramebufferOnly": false,
+        
+        "runInBackground": true,
+        "captureSingleScreen": false,
+        "muteOtherAudioSources": false,
+        "Prepare IOS For Recording": false,
+        "Force IOS Speakers When Recording": false,
+        "deferSystemGesturesMode": 0,
+        "hideHomeButton": false,
+        "submitAnalytics": true,
+        "usePlayerLog": true,
+        " bakeCollisionMeshes": false,
+        "forceSingleInstance": false,
+        "useFlipModelSwapchain": true,
+        "resizableWindow": false,
+        "useMacAppStoreValidation": false,
+        "macAppStoreCategory": "public.app-category.games",
+        "gpuCapture": false,
+        "switchQueueCommandMemory": 0,
+        "switchQueueControlMemory": 16384,
+        "switchQueueComputeMemory": 262144,
+        "switchNVNShaderPoolsGranularity": 33554432,
+        "switchNVNDefaultPoolsGranularity": 16777216,
+        "switchNVNOtherPoolsGranularity": 16777216,
+        
+        "vulkanNumSwapchainBuffers": 3,
+        "vulkanEnableSetSRGBWrite": false,
+        "vulkanEnablePreTransform": false,
+        "vulkanEnableLateAcquireNextImage": false,
+        "vulkanEnableCommandBufferRecycling": true,
+        
+        "loadStoreDebugModeEnabled": false,
+        
+        "cameraUsageDescription": "Neon Dreams needs camera access for AR features",
+        "locationUsageDescription": "Neon Dreams uses location for location-based quests",
+        "microphoneUsageDescription": "Neon Dreams can record audio for voice chat",
+        "bluetoothUsageDescription": "Neon Dreams connects to controllers via Bluetooth",
+        
+        "switchNMETAOverride": "",
+        "switchNetLibKey": "",
+        "switchSocketMemoryPoolSize": 6144,
+        "switchSocketAllocatorPoolSize": 128,
+        "switchSocketConcurrencyLimit": 14,
+        "switchScreenResolutionBehavior": 2,
+        "switchUseCPUProfiler": false,
+        "switchUseGOLDLinker": false,
+        
+        "switchApplicationID": "0x01004b9000490000",
+        "switchNSODependencies": [],
+        
+        "switchTitleNames_0": "",
+        "switchTitleNames_1": "",
+        "switchTitleNames_2": "",
+        "switchTitleNames_3": "",
+        "switchTitleNames_4": "",
+        "switchTitleNames_5": "",
+        "switchTitleNames_6": "",
+        "switchTitleNames_7": "",
+        "switchTitleNames_8": "",
+        "switchTitleNames_9": "",
+        "switchTitleNames_10": "",
+        "switchTitleNames_11": "",
+        "switchTitleNames_12": "",
+        "switchTitleNames_13": "",
+        "switchTitleNames_14": "",
+        "switchTitleNames_15": "",
+        "switchPublisherNames_0": "",
+        "switchPublisherNames_1": "",
+        "switchPublisherNames_2": "",
+        "switchPublisherNames_3": "",
+        "switchPublisherNames_4": "",
+        "switchPublisherNames_5": "",
+        "switchPublisherNames_6": "",
+        "switchPublisherNames_7": "",
+        "switchPublisherNames_8": "",
+        "switchPublisherNames_9": "",
+        "switchPublisherNames_10": "",
+        "switchPublisherNames_11": "",
+        "switchPublisherNames_12": "",
+        "switchPublisherNames_13": "",
+        "switchPublisherNames_14": "",
+        "switchPublisherNames_15": "",
+        "switchIcons_0": "",
+        "switchIcons_1": "",
+        "switchIcons_2": "",
+        "switchIcons_3": "",
+        "switchIcons_4": "",
+        "switchIcons_5": "",
+        "switchIcons_6": "",
+        "switchIcons_7": "",
+        "switchIcons_8": "",
+        "switchIcons_9": "",
+        "switchIcons_10": "",
+        "switchIcons_11": "",
+        "switchIcons_12": "",
+        "switchIcons_13": "",
+        "switchIcons_14": "",
+        "switchIcons_15": "",
+        "switchSmallIcons_0": "",
+        "switchSmallIcons_1": "",
+        "switchSmallIcons_2": "",
+        "switchSmallIcons_3": "",
+        "switchSmallIcons_4": "",
+        "switchSmallIcons_5": "",
+        "switchSmallIcons_6": "",
+        "switchSmallIcons_7": "",
+        "switchSmallIcons_8": "",
+        "switchSmallIcons_9": "",
+        "switchSmallIcons_10": "",
+        "switchSmallIcons_11": "",
+        "switchSmallIcons_12": "",
+        "switchSmallIcons_13": "",
+        "switchSmallIcons_14": "",
+        "switchSmallIcons_15": "",
+        "switchManualHTML": "",
+        "switchAccessibleURLs": "",
+        "switchLegalInformation": "",
+        
+        "switchMainThreadStackSize": 1048576,
+        "switchPresenceGroupId": "",
+        "switchLogoHandling": 0,
+        "switchReleaseVersion": 0,
+        "switchDisplayVersion": "1.0.0",
+        "switchStartupUserAccount": 0,
+        "switchTouchScreenUsage": 0,
+        "switchSupportedLanguagesMask": 0,
+        "switchLogoType": 0,
+        "switchApplicationErrorCodeCategory": "",
+        "switchUserAccountSaveDataSize": 0,
+        "switchUserAccountSaveDataJournalSize": 0,
+        "switchApplicationAttribute": 0,
+        "switchCardSpecSize": -1,
+        "switchCardSpecClock": -1,
+        "switchRatingsMask": 0,
+        "switchRatingsInt_0": 0,
+        "switchRatingsInt_1": 0,
+        "switchRatingsInt_2": 0,
+        "switchRatingsInt_3": 0,
+        "switchRatingsInt_4": 0,
+        "switchRatingsInt_5": 0,
+        "switchRatingsInt_6": 0,
+        "switchRatingsInt_7": 0,
+        "switchRatingsInt_8": 0,
+        "switchRatingsInt_9": 0,
+        "switchRatingsInt_10": 0,
+        "switchRatingsInt_11": 0,
+        "switchRatingsInt_12": 0,
+        "switchLocalCommunicationIds_0": "",
+        "switchLocalCommunicationIds_1": "",
+        "switchLocalCommunicationIds_2": "",
+        "switchLocalCommunicationIds_3": "",
+        "switchLocalCommunicationIds_4": "",
+        "switchLocalCommunicationIds_5": "",
+        "switchLocalCommunicationIds_6": "",
+        "switchLocalCommunicationIds_7": "",
+        "switchParentalControl": 0,
+        "switchAllowsScreenshot": 1,
+        "switchAllowsVideoCapturing": 1,
+        "switchAllowsRuntimeAddOnContentInstall": 0,
+        "switchDataLossConfirmation": 0,
+        "switchUserAccountLockEnabled": 0,
+        "switchSystemResourceMemory": 16777216,
+        "switchSupportedNpadStyles": 22,
+        "switchNativeFsCacheSize": 32,
+        "switchIsHoldTypeHorizontal": 0,
+        "switchSupportedNpadCount": 8,
+        "switchSocketConfigEnabled": 0,
+        "switchTcpInitialSendBufferSize": 32,
+        "switchTcpInitialReceiveBufferSize": 64,
+        "switchTcpAutoSendBufferSizeMax": 256,
+        "switchTcpAutoReceiveBufferSizeMax": 256,
+        "switchUdpSendBufferSize": 9,
+        "switchUdpReceiveBufferSize": 42,
+        "switchSocketBufferEfficiency": 4,
+        "switchSocketInitializeEnabled": 1,
+        "switchNetworkInterfaceManagerInitializeEnabled": 1,
+        "switchPlayerConnectionEnabled": 1,
+        
+        "ps4NPAgeRating": 12,
+        "ps4NPTitleSecret": "",
+        "ps4NPTrophyPackPath": "",
+        "ps4ParentalLevel": 11,
+        "ps4ContentID": "ED1633-NPXX51362_00-0000000000000000",
+        "ps4Category": 0,
+        "ps4MasterVersion": "01.00",
+        "ps4AppVersion": "01.00",
+        "ps4AppType": 0,
+        "ps4ParamSfxPath": "",
+        "ps4VideoOutPixelFormat": 0,
+        "ps4VideoOutInitialWidth": 1920,
+        "ps4VideoOutBaseModeInitialWidth": 1920,
+        "ps4VideoOutReprojectionRate": 60,
+        "ps4PronunciationXMLPath": "",
+        "ps4PronunciationSIGPath": "",
+        "ps4BackgroundImagePath": "",
+        "ps4StartupImagePath": "",
+        "ps4StartupImagesFolder": "",
+        "ps4IconImagesFolder": "",
+        "ps4SaveDataImagePath": "",
+        "ps4SdkOverride": "",
+        "ps4BGMPath": "",
+        "ps4ShareFilePath": "",
+        "ps4ShareOverlayImagePath": "",
+        "ps4PrivacyGuardImagePath": "",
+        "ps4ExtraSceSysFile": "",
+        "ps4NPtitleDatPath": "",
+        "ps4RemotePlayKeyAssignment": -1,
+        "ps4RemotePlayKeyMappingDir": "",
+        "ps4PlayTogetherPlayerCount": 0,
+        "ps4EnterButtonAssignment": 1,
+        "ps4ApplicationParam1": 0,
+        "ps4ApplicationParam2": 0,
+        "ps4ApplicationParam3": 0,
+        "ps4ApplicationParam4": 0,
+        "ps4DownloadDataSize": 0,
+        "ps4GarlicHeapSize": 2048,
+        "ps4ProGarlicHeapSize": 2560,
+        
+        "ps4Passcode": "bi5EXACT4yfWvM2byd91IFh0fi",
+        "ps4pnSessions": 1,
+        "ps4pnPresence": 1,
+        "ps4pnFriends": 1,
+        "ps4pnGameCustomData": 1,
+        
+        "playerPrefsSupport": 0,
+        
+        "enableApplicationExit": 0,
+        "resetTempFolder": 1,
+        "restrictedAudioUsageRights": 0,
+        "ps4UseResolutionFallback": 0,
+        "ps4ReprojectionSupport": 0,
+        "ps4UseAudio3dBackend": 0,
+        "ps4UseLowGarlicFragmentationMode": 1,
+        "ps4SocialScreenEnabled": 0,
+        "ps4ScriptOptimizationLevel": 0,
+        "ps4Audio3dVirtualSpeakerCount": 14,
+        "ps4attribCpuUsage": 0,
+        "ps4PatchPkgPath": "",
+        "ps4PatchLatestPkgPath": "",
+        "ps4PatchChangeinfoPath": "",
+        "ps4PatchDayOne": 0,
+        "ps4attribUserManagement": 0,
+        "ps4attribMoveSupport": 0,
+        "ps4attrib3DSupport": 0,
+        "ps4attribShareSupport": 0,
+        "ps4attribExclusiveVR": 0,
+        "ps4disableAutoHideSplash": 0,
+        "ps4videoabortingOnError": 0,
+        "ps4attribEyeToEyeDistanceSettingVR": 0,
+        "ps4IncludedModules": [],
+        "ps4attribVROutputEnabled": 0,
+        
+        "monopluginLevel": 0,
+        
+        "ps4attribEyeOffsetOriginY": 0,
+        
+        "ps4IncludedModulesReconcile": 0,
+        
+        "moloSetupOption": 0,
+        "ps4SystemBootImagePath": "",
+        "ps4SystemBootNeedSaveData": 0,
+        
+        "ps4UseDebugIl2cppLibs": 0,
+        
+        "ps4DebugIl2cppLibsDirectory": "",
+        
+        "ps4naborOnlineId": "",
+        "ps4naborOnlineSecret": "",
+        
+        "ps5param": "",
+        "ps5backButtonConfig": "",
+        "ps5TriggerEffectConfig": "",
+        
+        "ps5UseHTTPSNpToolkit": 0,
+        
+        "ps5StreamingInstallEnabled": 0,
+        "ps5StreamingInstallExclusiveArchives": [],
+        "ps5StreamingInstallLaunchChunk": 0,
+        
+        "ps5UsePlayReady": 0,
+        
+        "ps5ProfilerAudio": 0,
+        "ps5ProfilerNetwork": 0,
+        "ps5ProfilerSave": 0,
+        "ps5ProfilerWebRequest": 0,
+        "ps5ProfilerGnmx": 0,
+        "ps5ProfilerImGui": 0,
+        
+        "ps5GpuScratchPoolSize": 2,
+        
+        "ps5NpRequestNumSlots": 32,
+        "ps5NpRequestMaxPayloadSize": 65535,
+        
+        "ps5FrameMarkerDefaultGroupEnabled": 1,
+        "ps5GnmxDebugLogShaderCompile": 0,
+        "ps5GpuResourceInitOnAllocationDisable": 0,
+        
+        "embeddedPs4二ImagePath": "",
+        
+        "embeddedPs4二PackImagePath": "",
+        
+        "ps4attribUserDefinedSettings": 0,
+        
+        "ps4attribVramSize": 0,
+        
+        "ps4attribRebootOopslogEnabled": 0,
+        
+        "ps4attribGameCustomData": 1,
+        
+        "playerPrefsMaxSize": 32768,
+        
+        "ps4attribPro2CPU": 0,
+        
+        "ps4attribPro2GPU": 0,
+        
+        "ps4attribGPUOnOOP": 0,
+        
+        "ps4EnterButtonAssignment2": 1,
+        
+        "ps4ApplicationParam5": 0,
+        
+        "ps4ApplicationParam6": 0,
+        
+        "ps4ApplicationParam7": 0,
+        
+        "ps4ApplicationParam8": 0,
+        
+        "ps4DownloadDataSize2": 0,
+        
+        "ps4DebugIl2cppLibsDirectory2": "",
+        
+        "ps5BgDownloadEnabled": 0,
+        
+        "ps5DiscVersion": "1.0.0",
+        
+        "ps5UseHTTPSNpToolkit2": 0,
+        
+        "ps5RFragment": 0,
+        
+        "ps5DisableAutoPauseAudioInBackground": 0,
+        
+        "ps5attribCpuUsage": 0,
+        
+        "ps5GnmxDebugLogGpuCoreS": 0,
+        
+        "ps5GpuResourceInitOnAllocationDisable2": 0,
+        
+        "ps4AppPosition": 0,
+        
+        "ps4AppSize": 0,
+        
+        "ps4AppType2": 0,
+        
+        "ps4Param1": 0,
+        
+        "ps4Param2": 0,
+        
+        "ps4Param3": 0,
+        
+        "ps4Param4": 0,
+        
+        "ps4Param5": 0,
+        
+        "ps4Param6": 0,
+        
+        "ps4Param7": 0,
+        
+        "ps4Param8": 0,
+        
+        "ps4Param9": 0,
+        
+        "ps4Param10": 0,
+        
+        "ps4attribVROutput2": 0,
+        
+        "ps4naborOnlineId2": "",
+        
+        "ps4naborOnlineSecret2": "",
+        
+        "ps5EntityId": "",
+        
+        "ps5Sdsdk": "",
+        
+        "ps5UseAudio3dBackend2": 0,
+        
+        "ps5ProfilerGpu2": 0,
+        
+        "ps4GpuScratchPoolSize2": 0,
+        
+        "ps5GpuScratchPoolSize2": 0,
+        
+        "ps4naborUserId": "",
+        
+        "ps5naborUserId": "",
+        
+        "ps4ApplicationVersion2": "01.00",
+        
+        "ps5ApplicationVersion2": "01.00",
+        
+        "ps5BackButtonConfig2": "",
+        
+        "ps5TriggerEffectConfig2": "",
+        
+        "ps5MediaPlayer": 0,
+        
+        "ps5MediaPlayer5": "",
+        
+        "ps5attribCdh": 0,
+        
+        "ps5attribSaveDataSize": 0,
+        
+        "ps5PlayStationPatchData": 0,
+        
+        "ps5attribUseAudio3dHardwareResource": 0,
+        
+        "ps5attribEyeToEyeDistanceSettingVR2": 0,
+        
+        "ps5IncludedModules2": [],
+        
+        "ps5UseHTTPSNpToolkit3": 0,
+        
+        "ps5StreamingInstallEnabled2": 0,
+        
+        "ps5StreamingInstallExclusiveArchives2": [],
+        
+        "ps5StreamingInstallLaunchChunk2": 0,
+        
+        "ps5GnmxDebugLogShaderCompile2": 0,
+        
+        "ps5GpuResourceInitOnAllocationDisable3": 0,
+        
+        "ps4GpuResourceInitOnAllocationDisable": 0,
+        
+        "ps5GpuResourceInitOnAllocationDisable": 0,
+        
+        "ps5ProfilerGnmx2": 0,
+        
+        "ps5ProfilerImGui2": 0,
+        
+        "ps4attribNPClientCertificate": 0,
+        
+        "ps5ProfilerSave2": 0,
+        
+        "ps4naborOnlineId3": "",
+        
+        "ps4naborOnlineSecret3": "",
+        
+        "ps5EntityId2": "",
+        
+        "ps4ApplicationVersion3": "01.00",
+        
+        "ps5ApplicationVersion3": "01.00",
+        
+        "ps4naborUserId2": "",
+        
+        "ps5naborUserId2": "",
+        
+        "ps4naborOnlineId4": "",
+        
+        "ps4naborOnlineSecret4": "",
+        
+        "ps5EntityId3": "",
+        
+        "ps4naborUserId3": "",
+        
+        "ps5naborUserId3": "",
+        
+        "m_SettingClass": "",
+        
+        "m_Version": 20,
+        
+        "AndroidProfiler": 0,
+        
+        "AndroidFilterTouchesWhenObscured": 0,
+        
+        "AndroidEnableSustainedPerformanceMode": 0,
+        
+        "AndroidSupportedAspectRatio": 1,
+        
+        "AndroidMinimumWindowWidth": 400,
+        
+        "AndroidMinimumWindowHeight": 300,
+        
+        "AndroidFullscreenMode": 1,
+        
+        "DefaultNativeOrientation": 3,
+        
+        "AndroidTargetArchitectures": 1,
+        
+        "AndroidTargetDevices": 0,
+        
+        "AndroidSplashScreenScale": 0,
+        
+        "AndroidSplashScreen": "",
+        
+        "AndroidKeystoreName": "",
+        
+        "AndroidKeyaliasName": "",
+        
+        "AndroidEnableArmv9SecurityFeatures": 0,
+        
+        "AndroidBuildApkPerCpuArchitecture": 0,
+        
+        "AndroidTVCompatibility": 0,
+        
+        "AndroidIsGame": 1,
+        
+        "AndroidEnableTango": 0,
+        
+        "androidEnableBanner": 1,
+        
+        "androidUseLowAccuracyLocation": 0,
+        
+        "androidUseCustomKeystore": 0,
+        
+        "m_AndroidBanners": [],
+        
+        "androidGamepadSupportLevel": 0,
+        
+        "AndroidValidateAppBundleSize": 1,
+        
+        "AndroidAppBundleSizeToValidate": 150,
+        
+        "AndroidInstallLocation": 1,
+        
+        "AndroidPreferredInstallLocation": 1,
+        
+        "AndroidMaxAspectRatio": 2.1,
+        
+        "aotOptions": "",
+        
+        "stripEngineCode": 1,
+        
+        "iPhoneStrippingLevel": 0,
+        
+        "iPhoneScriptCallOptimization": 0,
+        
+        "ForceInternetPermission": 0,
+        
+        "ForceSDCardPermission": 0,
+        
+        "CreateWallpaper": 0,
+        
+        "APIVersion": "",
+        
+        "AssetPacks": [],
+        
+        "iPhoneRequirePersistentWiFi": 0,
+        
+        "iPhoneAllowHTTPDownload": 0,
+        
+        "iPhoneAllowedOrientations": 0,
+        
+        "iPhoneAllowRotation": 1,
+        
+        "iPhoneUseLaunchScreen": 0,
+        
+        "iPhoneLaunchScreenType": 0,
+        
+        "iPhoneLaunchScreenBackgroundColor": {
+            "a": 1,
+            "b": 0,
+            "g": 0,
+            "r": 0
+        },
+        
+        "iPhoneLaunchScreenFillPct": 25,
+        
+        "iPhoneLaunchScreenSize": 100,
+        
+        "iPhoneLaunchScreenCustomXibPath": "",
+        
+        "iPhoneLaunchScreeniPadType": 0,
+        
+        "iPhoneLaunchScreeniPadImage": "",
+        
+        "iPhoneLaunchScreeniPadBackgroundColor": {
+            "a": 1,
+            "b": 0,
+            "g": 0,
+            "r": 0
+        },
+        
+        "iPhoneLaunchScreeniPadFillPct": 25,
+        
+        "iPhoneLaunchScreeniPadSize": 100,
+        
+        "iPhoneLaunchScreeniPadCustomXibPath": "",
+        
+        "iPhoneLaunchScreenCustomStoryboardPath": "",
+        
+        "iPhoneLaunchScreeniPadCustomStoryboardPath": "",
+        
+        "iPhoneDeviceRequirements": [],
+        
+        "iPhoneURLSchemes": [],
+        
+        "iPhoneBackgroundModes": 0,
+        
+        "iPhoneMetal": 1,
+        
+        "iPhoneMetalEditorSupport": 1,
+        
+        "iPhoneMetalAPIMesh": 0,
+        
+        "iPhoneRenderExtraFrameOnPause": 0,
+        
+        "iosCopyPluginsCodeInsteadOfSymlink": 0,
+        
+        "appleDeveloperTeamID": "",
+        
+        "iOSManualSigningProvisioningProfileId": "",
+        
+        "tvOSManualSigningProvisioningProfileId": "",
+        
+        "iOSManualSigningProvisioningProfileIdEditor": "",
+        
+        "tvOSManualSigningProvisioningProfileIdEditor": "",
+        
+        "iOSManualSigningProvisioningProfileIdRelease": "",
+        
+        "tvOSManualSigningProvisioningProfileIdRelease": "",
+        
+        "appleEnableAutomaticSigning": 0,
+        
+        "iOSRequireARKit": 0,
+        
+        "iOSAutomaticallyDetectAndAddCapabilities": 1,
+        
+        "appleEnableProMotion": 0,
+        
+        "shaderPrecisionModel": 0,
+        
+        "clothBias": 1,
+        
+        "iPhoneActionTip": "",
+        
+        "iPhoneStatusBarHidden": 1,
+        
+        "iPhoneStatusbarStyle": 0,
+        
+        "iPhoneFullscreen": 1,
+        
+        "iPhoneAllowCameraAccess": 1,
+        
+        "iPhoneAllowMicrophoneAccess": 1,
+        
+        "iPhoneAllowLocationAccess": 0,
+        
+        "iPhoneAllowOtiose": 1,
+        
+        "iPhoneAllowVoiceRecognition": 0,
+        
+        "iPhoneBackgroundAudio": 0,
+        
+        "iPhoneOpenGLES2": 0,
+        
+        "iPhoneApplicationDisplayName": "Neon Dreams",
+        
+        "iPhoneMobileBundleIdentifier": "com.neondreams.game",
+        
+        "iPhoneBuildNumber": 0,
+        
+        "iPhoneInternalBundleIdentifier": "",
+        
+        "iPhoneMapsIntegration": 0,
+        
+        "iPhoneDataProtection": 0,
+        
+        "iPhoneGameCenter": 0,
+        
+        "iPhoneTargetOSVersion": "12.0",
+        
+        "iOSTargetOSVersionString": "12.0",
+        
+        "tvOSTargetOSVersionString": "12.0",
+        
+        "iOSRequiresPersistentWiFi": 0,
+        
+        "iOSRequiresFullScreen": 1,
+        
+        "iOSMetalFramebufferOnly": 0,
+        
+        "iOSForceSRGB": 0,
+        
+        "iOSBuildNumber": 0,
+        
+        "tvOSBuildNumber": 0,
+        
+        "iOSManualSigningProvisioningProfileType": 0,
+        
+        "tvOSManualSigningProvisioningProfileType": 0,
+        
+        "appleDeveloperIDForBuilding": "",
+        
+        "iOSManualSigningProvisioningProfileIdDevelopment": "",
+        
+        "tvOSManualSigningProvisioningProfileIdDevelopment": "",
+        
+        "iPhoneDevelopmentTeam": "",
+        
+        "tvOSDevelopmentTeam": "",
+        
+        "iOSProvisioningProfileType": 0,
+        
+        "tvOSProvisioningProfileType": 0,
+        
+        "iOSSwiftVersion": "5.0",
+        
+        "iOSGenerateSwiftPackageSwiftFile": 0,
+        
+        "appleEnableAutomaticSigning2": 0,
+        
+        "iPhoneSkipSigning": 0,
+        
+        "iPhoneValidateProduct": 0,
+        
+        "iPhoneSigningId": "",
+        
+        "iPhoneSigningId2": "",
+        
+        "tvOSSigningId": "",
+        
+        "tvOSSigningId2": "",
+        
+        "iOSLastKnownDeviceType": 0,
+        
+        "EditorVersion": "2022.3.22f1",
+        
+        "EditorVersionWithRevision": "2022.3.22f1 (4b5c8a3ab5ed)",
+        
+        "macOSTargetOSVersion": "10.13.0",
+        
+        "macOSRequireSANSPermissions": 0,
+        
+        "macOSTargetOSVersionString": "10.13.0",
+        
+        "macOSTargetArchitectures": 1,
+        
+        "macOSEntitlementsId": "",
+        
+        "macOSEntitlementsPath": "",
+        
+        "macOSEntitlements2Id": "",
+        
+        "macOSEntitlements2Path": "",
+        
+        "VirtualRealitySupported": false,
+        
+        "VRSettings": [],
+        
+        "WebGLSettings": {
+            "memorySize": 32,
+            "modulesDirectory": "",
+            "template": "APPLICATION:Default",
+            "compressionFormat": 1,
+            "nameFilesAsHashes": false,
+            "dataCaching": true,
+            "debugSymbolMode": 0,
+            "emulateGLSLESv1": false,
+            "emulateGLSLESv2": false,
+            "emulateGLSLESv3": false,
+            "enableLinkerTarget": 0,
+            "_threadsSupport": 0,
+            "modules": {
+                "modules": []
+            },
+            "memoryGrowthMode": 2,
+            "memoryLinearGrowthStep": 16,
+            "memoryMaximumGrowthStep": 96,
+            "memoryInitialGrowthSize": 96
+        },
+        
+        "FacebookSDKVersion": "7.9.4",
+        
+        "FacebookAppId": "",
+        
+        "FacebookCookies": 1,
+        
+        "FacebookStatus": 1,
+        
+        "FacebookXfbml": 0,
+        
+        "FacebookFrictionlessRequests": 1,
+        
+        "APICompatibilityLevel": 6,
+        
+        "ActiveInputHandler": 0,
+        
+        "CloudProjectId": "",
+        
+        "FramebufferDepthMemorylessMode": 0,
+        
+        "ProjectName": "Neon Dreams",
+        
+        "OrganizationId": "",
+        
+        "CloudEnabled": 0,
+        
+        "LegacyClampBlendShapeWeights": 0,
+        
+        "PlayerDataPath": "",
+        
+        "ForceSRGBBlit": 1,
+        
+        "DisplayResolutionDialog": 0,
+        
+        "MTRendering": 1,
+        "MTRendering@macOS": 1,
+        "MTGlesFirst": 1,
+        
+        "xboxOneDisableKinectGpuReservation": 1,
+        
+        "xboxOneEnable7thCore": 1,
+        
+        "vrSettings": {},
+        
+        "cloudServicesEnabled": {},
+        
+        " luminIcon": "",
+        
+        " luminCertPath": "",
+        
+        " luminIsChannelApp": 0,
+        
+        " luminVersion": "1.0.0.0",
+        
+        " luminMinSDKVersion": "0x2020506",
+        
+        " luminTargetSDKVersion": "0x2020506",
+        
+        " luminRemoveCacheOnRelease": 0,
+        
+        " luminAppManifest": "{\"com.neondreams.game\":{\"name\":\"Neon Dreams\",\"version\":\"1.0.0\",\"majorVersion\":1,\"minorVersion\":0,\"publisher\":\"Neon Dreams Studio\",\"publisherId\":\"com.neondreams\",\"domains\":[],\"iconPath\":\"meta/app-icon.png\",\"splashScreenPath\":\"meta/splashscreen.png\",\"localizedNames\":{},\"localizedDescriptions\":{},\"uris\":[]}}",
+        
+        " luminPackageName": "com.neondreams.game",
+        
+        " luminPackageVersionCode": 1,
+        
+        " luminPackageVersionName": "1.0.0",
+        
+        " apiCompatibilityLevel": 6,
+        
+        " activeInputHandler": 0,
+        
+        " cloudProjectId": "",
+        
+        " framebufferDepthMemorylessMode": 0,
+        
+        " projectName": "Neon Dreams",
+        
+        " organizationId": "",
+        
+        " cloudEnabled": 0,
+        
+        " legacyClampBlendShapeWeights": 0,
+        
+        " playerDataPath": "",
+        
+        " forceSRGBBlit": 1,
+        
+        " displayResolutionDialog": 0,
+        
+        " mTRendering": 1,
+        
+        " mTRendering@macOS": 1,
+        
+        " mTGlesFirst": 1,
+        
+        "xboxOneDisableKinectGpuReservation": 1,
+        
+        "xboxOneEnable7thCore": 1,
+        
+        "vrSettings": {},
+        
+        "cloudServicesEnabled": {},
+        
+        "luminIcon": "",
+        
+        "luminCertPath": "",
+        
+        "luminIsChannelApp": 0,
+        
+        "luminVersion": "1.0.0.0",
+        
+        "luminMinSDKVersion": "0x2020506",
+        
+        "luminTargetSDKVersion": "0x2020506",
+        
+        "luminRemoveCacheOnRelease": 0,
+        
+        "luminAppManifest": "",
+        
+        "luminPackageName": "",
+        
+        "luminPackageVersionCode": 1,
+        
+        "luminPackageVersionName": "1.0.0",
+        
+        "embedded":
+        {}
+}
